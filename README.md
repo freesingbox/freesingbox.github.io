@@ -1,4 +1,4 @@
-# 「11月19日」最高速度18.4M/S，2026年Singbox每天更新免费机场订阅节点链接  更新时间 2026-11-19 09:12:29
+# 「11月28日」最高速度20.6M/S，2026年Singbox每天更新免费机场订阅节点链接  更新时间 2026-11-28 10:01:02
 所有免费clash节点都爬取自网络，请勿用于非法用途 。节点地址：<a href="https://freesingbox.github.io" target="_blank">点击跳转</a>
 
 ## clash使用教程：
@@ -9,23 +9,23 @@
 
 ### 免费Clash节点订阅链接
 
-- https://freesingbox.github.io/uploads/2026/11/0-20261119.yaml
-- https://freesingbox.github.io/uploads/2026/11/1-20261119.yaml
-- https://freesingbox.github.io/uploads/2026/11/2-20261119.yaml
-- https://freesingbox.github.io/uploads/2026/11/3-20261119.yaml
-- https://freesingbox.github.io/uploads/2026/11/4-20261119.yaml
+- https://freesingbox.github.io/uploads/2026/11/0-20261128.yaml
+- https://freesingbox.github.io/uploads/2026/11/1-20261128.yaml
+- https://freesingbox.github.io/uploads/2026/11/2-20261128.yaml
+- https://freesingbox.github.io/uploads/2026/11/3-20261128.yaml
+- https://freesingbox.github.io/uploads/2026/11/4-20261128.yaml
 
 ### 免费V2ray节点订阅链接
 
-- https://freesingbox.github.io/uploads/2026/11/0-20261119.txt
-- https://freesingbox.github.io/uploads/2026/11/1-20261119.txt
-- https://freesingbox.github.io/uploads/2026/11/2-20261119.txt
-- https://freesingbox.github.io/uploads/2026/11/3-20261119.txt
-- https://freesingbox.github.io/uploads/2026/11/4-20261119.txt
+- https://freesingbox.github.io/uploads/2026/11/0-20261128.txt
+- https://freesingbox.github.io/uploads/2026/11/1-20261128.txt
+- https://freesingbox.github.io/uploads/2026/11/2-20261128.txt
+- https://freesingbox.github.io/uploads/2026/11/3-20261128.txt
+- https://freesingbox.github.io/uploads/2026/11/4-20261128.txt
 
 ### 免费Sing-box节点订阅链接
 
-- https://freesingbox.github.io/uploads/2026/11/20261119.json
+- https://freesingbox.github.io/uploads/2026/11/20261128.json
 
 ## 更多Clash节点订阅 ：
 
